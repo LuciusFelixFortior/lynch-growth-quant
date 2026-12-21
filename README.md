@@ -1,0 +1,1 @@
+# lynch-growth-quant
