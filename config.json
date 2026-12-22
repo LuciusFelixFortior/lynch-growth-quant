@@ -1,0 +1,119 @@
+{
+  "name": "Lynch Growth Quant 成长投资十派模拟盘",
+  "symbols": [
+    "QQQ",
+    "NVDA",
+    "MSFT",
+    "AMZN",
+    "META",
+    "GOOGL",
+    "AVGO",
+    "COST",
+    "NFLX",
+    "LLY"
+  ],
+  "fee_bps": 7,
+  "allow_short": false,
+  "strategies": [
+    {
+      "id": "01-lynch",
+      "name": "1 彼得·林奇 Lynch GARP代理",
+      "type": "quality_trend",
+      "params": {
+        "window": 50,
+        "mom": 60,
+        "top_n": 6,
+        "gross": 0.95
+      }
+    },
+    {
+      "id": "02-fisher",
+      "name": "2 费雪 Fisher 优质成长",
+      "type": "quality_trend",
+      "params": {
+        "window": 100,
+        "mom": 120,
+        "top_n": 5,
+        "gross": 0.9
+      }
+    },
+    {
+      "id": "03-oneil",
+      "name": "3 欧奈尔 O'Neil CANSLIM代理",
+      "type": "momentum",
+      "params": {
+        "window": 50,
+        "mom": 90,
+        "top_n": 4,
+        "gross": 0.95
+      }
+    },
+    {
+      "id": "04-minervini",
+      "name": "4 米勒维尼 Minervini SEPA代理",
+      "type": "stage",
+      "params": {
+        "top_n": 5,
+        "gross": 0.9
+      }
+    },
+    {
+      "id": "05-weinstein",
+      "name": "5 魏因斯坦 Weinstein 阶段分析",
+      "type": "stage",
+      "params": {
+        "top_n": 8,
+        "gross": 0.85
+      }
+    },
+    {
+      "id": "06-darvas",
+      "name": "6 达瓦斯 Darvas 箱体",
+      "type": "breakout",
+      "params": {
+        "window": 40,
+        "top_n": 4,
+        "gross": 0.9
+      }
+    },
+    {
+      "id": "07-livermore",
+      "name": "7 利弗莫尔 Livermore 突破",
+      "type": "breakout",
+      "params": {
+        "window": 60,
+        "top_n": 4,
+        "gross": 0.9
+      }
+    },
+    {
+      "id": "08-elder",
+      "name": "8 埃尔德 Elder 三重滤网代理",
+      "type": "elder",
+      "params": {
+        "top_n": 5,
+        "gross": 0.85
+      }
+    },
+    {
+      "id": "09-wyckoff",
+      "name": "9 威科夫 Wyckoff 吸筹代理",
+      "type": "wyckoff",
+      "params": {
+        "top_n": 5,
+        "gross": 0.85
+      }
+    },
+    {
+      "id": "10-druckenmiller",
+      "name": "10 德鲁肯米勒 Druckenmiller 成长动量",
+      "type": "momentum",
+      "params": {
+        "window": 50,
+        "mom": 20,
+        "top_n": 3,
+        "gross": 0.95
+      }
+    }
+  ]
+}
