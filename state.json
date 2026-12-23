@@ -1,14 +1,16 @@
 {
   "inception": "2026-12-21T18:36:51.322102+00:00",
-  "runs": 7,
+  "runs": 8,
   "accounts": {
     "01-lynch": {
-      "cash": 1527.1288282982914,
+      "cash": 100.6919498272787,
       "positions": {
         "AMZN": 6.41645649951845,
-        "AVGO": 4.429392945369132
+        "AVGO": 4.020812701190879,
+        "META": 2.185060800352966
       },
-      "last_equity": 5000.5
+      "last_equity": 5008.0,
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00"
     },
     "02-fisher": {
       "cash": 496.84999999999957,
@@ -19,15 +21,18 @@
         "COST": 0.8734768746997423,
         "LLY": 0.6907773547832493
       },
-      "last_equity": 5037.79
+      "last_equity": 5041.82,
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00"
     },
     "03-oneil": {
-      "cash": 1505.0000861522037,
+      "cash": 248.9625782643027,
       "positions": {
-        "META": 2.417477672866921,
-        "AMZN": 6.496267446472949
+        "META": 2.1881058904736865,
+        "AMZN": 5.876960285816956,
+        "AVGO": 4.0264160862462
       },
-      "last_equity": 5047.07
+      "last_equity": 5014.85,
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00"
     },
     "04-minervini": {
       "cash": 496.8499999999999,
@@ -36,7 +41,8 @@
         "META": 2.0721237196002185,
         "LLY": 1.1512955913054157
       },
-      "last_equity": 5063.19
+      "last_equity": 5047.44,
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00"
     },
     "05-weinstein": {
       "cash": 747.5253500000006,
@@ -45,51 +51,224 @@
         "META": 1.9567754992091395,
         "LLY": 1.0872068033894142
       },
-      "last_equity": 5059.67
+      "last_equity": 5044.8,
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00"
     },
     "06-darvas": {
-      "cash": 1457.9274279814,
+      "cash": 3221.0495572771406,
       "positions": {
-        "META": 2.417477672866921,
-        "AVGO": 4.471798848621388
+        "META": 2.417477672866921
       },
-      "last_equity": 4966.88
+      "last_equity": 4976.21,
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00"
     },
     "07-livermore": {
-      "cash": 3215.6072324674633,
-      "positions": {
-        "AVGO": 4.455158951406403
-      },
-      "last_equity": 4948.4
+      "cash": 4972.168652750546,
+      "positions": {},
+      "last_equity": 4972.17,
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00"
     },
     "08-elder": {
-      "cash": 748.8880801206169,
+      "cash": 751.7040995721952,
       "positions": {
-        "AMZN": 3.11582967010464,
-        "META": 1.1612641507221586,
-        "AVGO": 2.1856631071493005,
-        "NFLX": 13.450819760991278,
-        "QQQ": 1.270329516123446
+        "AMZN": 3.9457707043246155,
+        "META": 1.4690866877945932,
+        "AVGO": 2.7033217622506243,
+        "NFLX": 16.487371049581224
       },
-      "last_equity": 4999.35
+      "last_equity": 5018.11,
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00"
     },
     "09-wyckoff": {
-      "cash": 1497.3425333428318,
+      "cash": 749.581336700998,
       "positions": {
-        "AMZN": 6.409058173551045,
-        "AVGO": 4.4957662916900585
+        "AMZN": 5.243977349956971,
+        "AVGO": 3.5927475652223757,
+        "META": 1.9524341106477954
       },
-      "last_equity": 4994.51
+      "last_equity": 5002.16,
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00"
     },
     "10-druckenmiller": {
-      "cash": 223.7618246608513,
+      "cash": 222.36136308462073,
       "positions": {
         "META": 2.187471939991297,
         "AVGO": 4.007967845138298,
-        "QQQ": 2.3452574520742333
+        "NFLX": 24.316940982912886
       },
-      "last_equity": 4953.36
+      "last_equity": 4964.99,
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00"
+    },
+    "11-short-momentum": {
+      "cash": 4996.850000000002,
+      "positions": {
+        "META": 1.0330151646626173,
+        "GOOGL": -2.6100574212632677,
+        "AVGO": 1.9008901234818223,
+        "COST": -0.7153075822603719,
+        "NFLX": 11.593396401409759,
+        "LLY": -0.5634501177610746
+      },
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00",
+      "last_equity": 4996.85
+    },
+    "12-short-trend": {
+      "cash": 5896.850000000004,
+      "positions": {
+        "QQQ": -0.6705359071978304,
+        "NVDA": -3.3166273584905657,
+        "MSFT": -0.9873834339001646,
+        "AMZN": 1.6647244880972198,
+        "META": -0.6198090987975704,
+        "GOOGL": -1.5660344527579606,
+        "AVGO": 1.1405340740890935,
+        "COST": 0.4291845493562232,
+        "NFLX": -6.9560378408458545,
+        "LLY": 0.33807007065664474
+      },
+      "last_borrow_ts": "2026-12-23T16:00:35+00:00",
+      "last_equity": 4996.85
+    },
+    "13-opt-long-call": {
+      "cash": 2000.0,
+      "positions": {},
+      "options": [],
+      "last_equity": 2000.0
+    },
+    "14-opt-long-put": {
+      "cash": 2000.0,
+      "positions": {},
+      "options": [],
+      "last_equity": 2000.0
+    },
+    "15-opt-short-put-spread": {
+      "cash": 2035.1710886749636,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "QQQ",
+          "kind": "put",
+          "side": -1,
+          "strike": 637.5498,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:00:35+00:00",
+          "entry_premium": 8.6305,
+          "multiplier": 14.900797937729566
+        },
+        {
+          "symbol": "QQQ",
+          "kind": "put",
+          "side": 1,
+          "strike": 603.9945,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:00:35+00:00",
+          "entry_premium": 2.5202,
+          "multiplier": 14.900797937729566
+        }
+      ],
+      "last_equity": 1998.75
+    },
+    "16-opt-short-call-spread": {
+      "cash": 2038.2400716844875,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "QQQ",
+          "kind": "call",
+          "side": -1,
+          "strike": 704.6603,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:00:35+00:00",
+          "entry_premium": 10.7992,
+          "multiplier": 14.900797937729566
+        },
+        {
+          "symbol": "QQQ",
+          "kind": "call",
+          "side": 1,
+          "strike": 738.2155,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:00:35+00:00",
+          "entry_premium": 4.1635,
+          "multiplier": 14.900797937729566
+        }
+      ],
+      "last_equity": 1998.69
+    },
+    "17-opt-iron-condor": {
+      "cash": 2073.4111603594506,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "QQQ",
+          "kind": "put",
+          "side": -1,
+          "strike": 637.5498,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:00:35+00:00",
+          "entry_premium": 8.6305,
+          "multiplier": 14.900797937729566
+        },
+        {
+          "symbol": "QQQ",
+          "kind": "put",
+          "side": 1,
+          "strike": 603.9945,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:00:35+00:00",
+          "entry_premium": 2.5202,
+          "multiplier": 14.900797937729566
+        },
+        {
+          "symbol": "QQQ",
+          "kind": "call",
+          "side": -1,
+          "strike": 704.6603,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:00:35+00:00",
+          "entry_premium": 10.7992,
+          "multiplier": 14.900797937729566
+        },
+        {
+          "symbol": "QQQ",
+          "kind": "call",
+          "side": 1,
+          "strike": 738.2155,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:00:35+00:00",
+          "entry_premium": 4.1635,
+          "multiplier": 14.900797937729566
+        }
+      ],
+      "last_equity": 1997.44
+    },
+    "18-opt-long-straddle": {
+      "cash": 1800.3938124422302,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "QQQ",
+          "kind": "call",
+          "side": 1,
+          "strike": 671.105,
+          "contracts": 0.29,
+          "expiry": "2027-01-22T16:00:35+00:00",
+          "entry_premium": 23.7017,
+          "multiplier": 14.900797937729566
+        },
+        {
+          "symbol": "QQQ",
+          "kind": "put",
+          "side": 1,
+          "strike": 671.105,
+          "contracts": 0.29,
+          "expiry": "2027-01-22T16:00:35+00:00",
+          "entry_premium": 21.499,
+          "multiplier": 14.900797937729566
+        }
+      ],
+      "last_equity": 1995.72
     }
   },
-  "last_run": "2026-12-23T08:31:04+00:00"
+  "last_run": "2026-12-23T16:00:35+00:00"
 }
